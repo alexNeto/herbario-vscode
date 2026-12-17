@@ -1,0 +1,70 @@
+{
+  "name": "herbario-theme",
+  "displayName": "Herbario",
+  "description": "Light and dark themes, each in two shades, that look like an old herbarium book: aged paper, iron-gall ink and faded pigments.",
+  "version": "0.1.0",
+  "publisher": "alexNeto",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#dcd6c7",
+    "theme": "light"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexNeto/herbario-vscode.git"
+  },
+  "bugs": "https://github.com/alexNeto/herbario-vscode/issues",
+  "homepage": "https://github.com/alexNeto/herbario-vscode#readme",
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "paper",
+    "sepia",
+    "vintage",
+    "book",
+    "herbarium"
+  ],
+  "categories": [
+    "Themes"
+  ],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Herbário Light",
+        "uiTheme": "vs",
+        "path": "./themes/herbario-light.json"
+      },
+      {
+        "label": "Herbário Lighter",
+        "uiTheme": "vs",
+        "path": "./themes/herbario-lighter.json"
+      },
+      {
+        "label": "Herbário Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/herbario-dark.json"
+      },
+      {
+        "label": "Herbário Darker",
+        "uiTheme": "vs-dark",
+        "path": "./themes/herbario-darker.json"
+      }
+    ]
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test.mjs",
+    "package": "vsce package",
+    "vscode:prepublish": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1",
+    "ovsx": "^1.5.0"
+  }
+}

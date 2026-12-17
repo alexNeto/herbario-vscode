@@ -1,0 +1,9 @@
+/.*
+!/.github/
+!/.gitignore
+!/.vscode/
+!/.vscodeignore
+
+node_modules/
+themes/
+*.vsix
